@@ -1,0 +1,11 @@
+app/globals.css
+package.json
+app/layout.tsx
+components/navbar.tsx
+components/hero.tsx
+components/about.tsx
+components/gallery-testimonials.tsx
+components/services.tsx
+components/contact-footer.tsx
+app/page.tsx
+next.config.mjs
